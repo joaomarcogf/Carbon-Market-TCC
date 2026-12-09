@@ -1,0 +1,13 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# CSV bruto do Ember (~70 MB): o repositório guarda a versão compactada (.csv.gz)
+dados/raw/ember_monthly_long.csv

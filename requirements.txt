@@ -1,0 +1,14 @@
+# Versões com que o notebook foi executado e conferido (dez/2026)
+pandas>=3.0
+numpy>=2.5
+scipy>=1.18
+statsmodels>=0.14        # classes ARDL e UECM (Parte B)
+scikit-learn>=1.9
+matplotlib>=3.11
+seaborn>=0.13
+openpyxl>=3.1            # leitura e escrita dos .xlsx
+requests>=2.34
+yfinance>=1.8            # só é usado se o cache do Yahoo não existir
+ruptures>=1.1            # quebras estruturais (seção 4.10)
+arch>=9.0                # teste de Phillips-Perron (seção 4.8)
+jupyter

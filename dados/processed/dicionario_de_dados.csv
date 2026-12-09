@@ -1,0 +1,149 @@
+coluna,fonte,transformacao,inicio,fim,n_obs,faltantes_pct
+eua_eur,ICAP Allowance Price Explorer (mercado secundário),—,2005-03,2026-06,256,2.3
+eua_eur_fim,ICAP Allowance Price Explorer (mercado secundário),—,2005-03,2026-06,256,2.3
+eua_vol_intramens,ICAP Allowance Price Explorer (mercado secundário),—,2005-03,2026-06,256,2.3
+eua_n_pregoes,ICAP Allowance Price Explorer (mercado secundário),—,2005-03,2026-06,256,2.3
+brent_usd_bbl,ICE via Yahoo Finance; FRED para verificação cruzada,—,2005-01,2026-10,262,0.0
+ttf_eur_mwh,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",convertida para euro,2005-01,2026-10,262,0.0
+api2_usd_t,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",—,2005-01,2026-09,261,0.4
+stoxx600,Yahoo Finance,—,2005-01,2026-10,262,0.0
+hh_usd_mmbtu,Henry Hub (NYMEX) via Yahoo Finance,—,2005-01,2026-10,262,0.0
+jkm_usd_mmbtu,JKM Platts (CME) via Yahoo Finance,—,2014-07,2026-10,144,45.0
+usd_por_eur,Banco Central Europeu (taxa de referência mensal),—,2005-01,2026-09,261,0.4
+fred_brent_usd_bbl,ICE via Yahoo Finance; FRED para verificação cruzada,—,None,None,0,100.0
+api2_eur_t,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",convertida para euro,2005-01,2026-09,261,0.4
+brent_eur_bbl,ICE via Yahoo Finance; FRED para verificação cruzada,convertida para euro,2005-01,2026-09,261,0.4
+carvao_eur_mwh,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",convertida para euro,2005-01,2026-09,261,0.4
+brent_eur_mwh,ICE via Yahoo Finance; FRED para verificação cruzada,convertida para euro,2005-01,2026-09,261,0.4
+gas_eur_mwh,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",convertida para euro,2005-01,2026-10,262,0.0
+hh_eur_mwh,Henry Hub (NYMEX) via Yahoo Finance,convertida para euro,2005-01,2026-09,261,0.4
+jkm_eur_mwh,JKM Platts (CME) via Yahoo Finance,convertida para euro,2014-07,2026-09,143,45.4
+gas_eur_tco2,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",normalizada por tonelada de CO₂,2005-01,2026-10,262,0.0
+carvao_eur_tco2,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+brent_eur_tco2,ICE via Yahoo Finance; FRED para verificação cruzada,normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+hh_eur_tco2,Henry Hub (NYMEX) via Yahoo Finance,normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+jkm_eur_tco2,JKM Platts (CME) via Yahoo Finance,normalizada por tonelada de CO₂,2014-07,2026-09,143,45.4
+razao_gas_carvao_tco2,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+preco_troca_eur_tco2,derivada neste notebook (ver §3.2),normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+n_paises,metadado de cobertura,—,2005-01,2026-09,261,0.4
+populacao,"Eurostat demo_gind (indicador AVG, anual repetido no ano)",—,2005-01,2026-09,261,0.4
+demanda_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+ger_total_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+ger_carvao_twh,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",—,2010-01,2026-06,198,24.4
+ger_gas_twh,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",—,2010-01,2026-06,198,24.4
+ger_oleo_outros_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+ger_nuclear_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2015-01,2026-06,138,47.3
+ger_hidro_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+ger_eolica_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+ger_solar_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+ger_bio_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+ger_renov_outras_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2015-01,2026-06,138,47.3
+ger_renovaveis_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+ger_fossil_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+importacao_liq_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+emissoes_mtco2,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+emissoes_carvao_mtco2,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",—,2010-01,2026-06,198,24.4
+emissoes_gas_mtco2,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",—,2010-01,2026-06,198,24.4
+estat_ger_carvao_gwh,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",—,2017-01,2026-08,116,55.7
+estat_ger_eolica_gwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2008-01,2026-08,224,14.5
+estat_ger_gas_gwh,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",—,2017-01,2026-08,116,55.7
+estat_ger_hidro_gwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2008-01,2026-08,224,14.5
+estat_ger_nuclear_gwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2008-01,2026-08,224,14.5
+estat_ger_oleo_gwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2017-01,2026-08,116,55.7
+estat_ger_renov_gwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2017-01,2026-08,116,55.7
+estat_ger_solar_gwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2017-01,2026-08,116,55.7
+estat_ger_total_gwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2008-01,2026-08,224,14.5
+temp_media,"Open-Meteo / reanálise ERA5, ponto da capital",—,2005-01,2026-09,261,0.4
+temp_max_media,"Open-Meteo / reanálise ERA5, ponto da capital",—,2005-01,2026-09,261,0.4
+temp_min_media,"Open-Meteo / reanálise ERA5, ponto da capital",—,2005-01,2026-09,261,0.4
+hdd,"Eurostat nrg_chdd_m, estendido com cálculo próprio (ver §2.4d)",—,2005-01,2026-09,261,0.4
+cdd,"Eurostat nrg_chdd_m, estendido com cálculo próprio (ver §2.4d)",—,2005-01,2026-09,261,0.4
+hdd_estat,Eurostat nrg_chdd_m,—,2005-01,2025-12,252,3.8
+cdd_estat,Eurostat nrg_chdd_m,—,2005-01,2025-12,252,3.8
+hdd_calc,cálculo próprio sobre a série diária do Open-Meteo,—,2005-01,2026-09,261,0.4
+cdd_calc,cálculo próprio sobre a série diária do Open-Meteo,—,2005-01,2026-09,261,0.4
+temp_max_ue,"Open-Meteo / reanálise ERA5, ponto da capital",—,2005-01,2026-09,261,0.4
+temp_min_ue,"Open-Meteo / reanálise ERA5, ponto da capital",—,2005-01,2026-09,261,0.4
+preco_elet_eur_mwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",convertida para euro,2015-01,2024-10,118,55.0
+intensidade_gco2_kwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+prod_industrial_eu,"Eurostat sts_inpr_m (NACE B-D, SCA, 2021=100)",—,2005-01,2026-08,260,0.8
+paises_com_demanda,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2005-01,2026-09,261,0.4
+paises_com_geracao,metadado de cobertura,—,2005-01,2026-09,261,0.4
+paises_com_emissoes,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2005-01,2026-09,261,0.4
+paises_com_preco,metadado de cobertura,—,2005-01,2026-09,261,0.4
+fracao_demanda_coberta,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2005-01,2026-09,261,0.4
+agregado_completo,metadado de cobertura,—,2005-01,2026-09,261,0.4
+hicp_ex_energia,Eurostat ei_cphi_m (base 2025=100),—,2005-01,2026-09,261,0.4
+hicp_total,Eurostat ei_cphi_m (base 2025=100),—,2005-01,2026-09,261,0.4
+epu_europa,"policyuncertainty.com — Baker, Bloom e Davis",—,2005-01,2026-09,261,0.4
+cpu,"Gavriilidis, Känzig, Raghavan e Stock",—,2005-01,2026-04,256,2.3
+cpu_gavriilidis,"Gavriilidis, Känzig, Raghavan e Stock",—,2005-01,2025-09,249,5.0
+spark_limpo_eur_mwh,derivada neste notebook (ver §3.2),convertida para euro,2015-01,2024-10,118,55.0
+dark_limpo_eur_mwh,derivada neste notebook (ver §3.2),convertida para euro,2015-01,2024-10,118,55.0
+margem_troca,derivada neste notebook (ver §3.2),—,2005-03,2026-06,256,2.3
+spread_ttf_hh_eur_mwh,"derivada neste notebook a partir de TTF, Henry Hub e JKM",convertida para euro,2005-01,2026-09,261,0.4
+spread_ttf_jkm_eur_mwh,"derivada neste notebook a partir de TTF, Henry Hub e JKM",convertida para euro,2014-07,2026-09,143,45.4
+eua_eur_real,ICAP Allowance Price Explorer (mercado secundário),deflacionada pelo HICP ex-energia,2005-03,2026-06,256,2.3
+eua_eur_fim_real,ICAP Allowance Price Explorer (mercado secundário),deflacionada pelo HICP ex-energia,2005-03,2026-06,256,2.3
+gas_eur_mwh_real,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+carvao_eur_mwh_real,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+brent_eur_mwh_real,ICE via Yahoo Finance; FRED para verificação cruzada,deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+gas_eur_tco2_real,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+carvao_eur_tco2_real,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+brent_eur_tco2_real,ICE via Yahoo Finance; FRED para verificação cruzada,deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+preco_elet_eur_mwh_real,"Ember, base mensal (ENTSO-E e operadores nacionais)",deflacionada pelo HICP ex-energia,2015-01,2024-10,118,55.0
+preco_troca_eur_tco2_real,derivada neste notebook (ver §3.2),deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+spark_limpo_eur_mwh_real,derivada neste notebook (ver §3.2),deflacionada pelo HICP ex-energia,2015-01,2024-10,118,55.0
+dark_limpo_eur_mwh_real,derivada neste notebook (ver §3.2),deflacionada pelo HICP ex-energia,2015-01,2024-10,118,55.0
+api2_eur_t_real,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+brent_eur_bbl_real,ICE via Yahoo Finance; FRED para verificação cruzada,deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+hh_eur_mwh_real,Henry Hub (NYMEX) via Yahoo Finance,deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+jkm_eur_mwh_real,JKM Platts (CME) via Yahoo Finance,deflacionada pelo HICP ex-energia,2014-07,2026-09,143,45.4
+hh_eur_tco2_real,Henry Hub (NYMEX) via Yahoo Finance,deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+jkm_eur_tco2_real,JKM Platts (CME) via Yahoo Finance,deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2014-07,2026-09,143,45.4
+spread_ttf_hh_eur_mwh_real,"derivada neste notebook a partir de TTF, Henry Hub e JKM",deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+spread_ttf_jkm_eur_mwh_real,"derivada neste notebook a partir de TTF, Henry Hub e JKM",deflacionada pelo HICP ex-energia,2014-07,2026-09,143,45.4
+demanda_per_capita_mwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",dividida pela população,2010-01,2026-06,198,24.4
+ger_per_capita_mwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",dividida pela população,2010-01,2026-06,198,24.4
+emissoes_per_capita_t,"Ember, base mensal (ENTSO-E e operadores nacionais)",dividida pela população,2010-01,2026-06,198,24.4
+part_renovaveis,"Ember, base mensal (ENTSO-E e operadores nacionais)",participação sobre a geração total,2010-01,2026-06,198,24.4
+part_fossil,"Ember, base mensal (ENTSO-E e operadores nacionais)",participação sobre a geração total,2010-01,2026-06,198,24.4
+part_carvao,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",participação sobre a geração total,2010-01,2026-06,198,24.4
+part_gas,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",participação sobre a geração total,2010-01,2026-06,198,24.4
+part_nuclear,"Ember, base mensal (ENTSO-E e operadores nacionais)",participação sobre a geração total,2015-01,2026-06,138,47.3
+part_eolica,"Ember, base mensal (ENTSO-E e operadores nacionais)",participação sobre a geração total,2010-01,2026-06,198,24.4
+part_solar,"Ember, base mensal (ENTSO-E e operadores nacionais)",participação sobre a geração total,2010-01,2026-06,198,24.4
+part_hidro,"Ember, base mensal (ENTSO-E e operadores nacionais)",participação sobre a geração total,2010-01,2026-06,198,24.4
+part_eolica_solar,"Ember, base mensal (ENTSO-E e operadores nacionais)",participação sobre a geração total,2010-01,2026-06,198,24.4
+carga_residual_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",—,2010-01,2026-06,198,24.4
+reg_2018_02,construída neste notebook,—,2005-01,2026-10,262,0.0
+reg_2019_01,construída neste notebook,—,2005-01,2026-10,262,0.0
+reg_2021_01,construída neste notebook,—,2005-01,2026-10,262,0.0
+reg_2022_02,construída neste notebook,—,2005-01,2026-10,262,0.0
+reg_2023_05,construída neste notebook,—,2005-01,2026-10,262,0.0
+fase_1,construída neste notebook,—,2005-01,2026-10,262,0.0
+fase_2,construída neste notebook,—,2005-01,2026-10,262,0.0
+fase_3,construída neste notebook,—,2005-01,2026-10,262,0.0
+fase_4,construída neste notebook,—,2005-01,2026-10,262,0.0
+mes_do_ano,construída neste notebook,—,2005-01,2026-10,262,0.0
+log_eua_eur_real,derivada neste notebook,logaritmo natural; deflacionada pelo HICP ex-energia,2005-03,2026-06,256,2.3
+log_gas_eur_tco2_real,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",logaritmo natural; deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+log_carvao_eur_tco2_real,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",logaritmo natural; deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+log_brent_eur_tco2_real,ICE via Yahoo Finance; FRED para verificação cruzada,logaritmo natural; deflacionada pelo HICP ex-energia; normalizada por tonelada de CO₂,2005-01,2026-09,261,0.4
+log_gas_eur_mwh_real,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",logaritmo natural; deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+log_carvao_eur_mwh_real,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",logaritmo natural; deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+log_brent_eur_mwh_real,ICE via Yahoo Finance; FRED para verificação cruzada,logaritmo natural; deflacionada pelo HICP ex-energia,2005-01,2026-09,261,0.4
+log_preco_elet_eur_mwh_real,"Ember, base mensal (ENTSO-E e operadores nacionais)",logaritmo natural; deflacionada pelo HICP ex-energia,2015-01,2024-10,118,55.0
+log_demanda_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",logaritmo natural,2010-01,2026-06,198,24.4
+log_demanda_per_capita_mwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",logaritmo natural; dividida pela população,2010-01,2026-06,198,24.4
+log_ger_total_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",logaritmo natural,2010-01,2026-06,198,24.4
+log_ger_renovaveis_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",logaritmo natural,2010-01,2026-06,198,24.4
+log_ger_carvao_twh,"NYMEX via Yahoo Finance, emendada com World Bank Pink Sheet",logaritmo natural,2010-01,2026-06,198,24.4
+log_ger_gas_twh,"ICE via Yahoo Finance, emendada com World Bank Pink Sheet",logaritmo natural,2010-01,2026-06,198,24.4
+log_emissoes_mtco2,"Ember, base mensal (ENTSO-E e operadores nacionais)",logaritmo natural,2010-01,2026-06,198,24.4
+log_carga_residual_twh,"Ember, base mensal (ENTSO-E e operadores nacionais)",logaritmo natural,2010-01,2026-06,198,24.4
+log_prod_industrial_eu,"Eurostat sts_inpr_m (NACE B-D, SCA, 2021=100)",logaritmo natural,2005-01,2026-08,260,0.8
+log_stoxx600,Yahoo Finance,logaritmo natural,2005-01,2026-10,262,0.0
+log_epu_europa,derivada neste notebook,logaritmo natural,2005-01,2026-09,261,0.4
+log_cpu,derivada neste notebook,logaritmo natural,2005-01,2026-04,256,2.3
+log_intensidade_gco2_kwh,"Ember, base mensal (ENTSO-E e operadores nacionais)",logaritmo natural,2010-01,2026-06,198,24.4
